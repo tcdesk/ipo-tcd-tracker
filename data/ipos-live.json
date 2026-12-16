@@ -1,16 +1,16 @@
 {
-  "generatedAtUtc": "2026-12-15T14:51:53.120271+00:00",
+  "generatedAtUtc": "2026-12-16T09:01:45.390166+00:00",
   "rows": [
     {
       "ticker": "SCTX",
       "company": "Scribe Therapeutics",
       "exchange": "NASDAQ",
       "ipoDate": "2026-08-14",
-      "currentPrice": 12.27,
+      "currentPrice": 12.19,
       "ipoAvwap": 21.25,
-      "distancePct": -42.25,
-      "historyRows": 86,
-      "latestBarDate": "2026-12-15",
+      "distancePct": -42.63,
+      "historyRows": 85,
+      "latestBarDate": "2026-12-14",
       "status": "Below",
       "dataMode": "live",
       "tvSymbol": "NASDAQ:SCTX"
@@ -20,11 +20,11 @@
       "company": "Ionic Digital",
       "exchange": "NASDAQ",
       "ipoDate": "2026-08-12",
-      "currentPrice": 52.98,
+      "currentPrice": 53.25,
       "ipoAvwap": 70.44,
-      "distancePct": -24.79,
-      "historyRows": 88,
-      "latestBarDate": "2026-12-15",
+      "distancePct": -24.41,
+      "historyRows": 87,
+      "latestBarDate": "2026-12-14",
       "status": "Below",
       "dataMode": "live",
       "tvSymbol": "NASDAQ:IOND"
