@@ -1,5 +1,5 @@
 {
-  "generatedAtUtc": "2026-12-18T23:14:17.866774+00:00",
+  "generatedAtUtc": "2026-12-22T01:55:52.768150+00:00",
   "rows": [
     {
       "ticker": "SCTX",
@@ -8,7 +8,7 @@
       "ipoDate": "2026-08-14",
       "currentPrice": 13.01,
       "ipoAvwap": 20.94,
-      "distancePct": -37.9,
+      "distancePct": -37.88,
       "historyRows": 89,
       "latestBarDate": "2026-12-18",
       "status": "Below",
@@ -21,7 +21,7 @@
       "exchange": "NASDAQ",
       "ipoDate": "2026-08-12",
       "currentPrice": 58.99,
-      "ipoAvwap": 69.82,
+      "ipoAvwap": 69.83,
       "distancePct": -15.52,
       "historyRows": 91,
       "latestBarDate": "2026-12-18",
