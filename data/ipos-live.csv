@@ -1,3 +1,3 @@
 ticker,company,exchange,ipoDate,currentPrice,ipoAvwap,distancePct,historyRows,latestBarDate,status,dataMode,tvSymbol
-SCTX,Scribe Therapeutics,NASDAQ,2026-08-14,11.84,20.82,-43.14,91,2026-12-22,Below,live,NASDAQ:SCTX
-IOND,Ionic Digital,NASDAQ,2026-08-12,56.08,69.71,-19.55,93,2026-12-22,Below,live,NASDAQ:IOND
+SCTX,Scribe Therapeutics,NASDAQ,2026-08-14,12.42,20.83,-40.37,91,2026-12-23,Below,live,NASDAQ:SCTX
+IOND,Ionic Digital,NASDAQ,2026-08-12,56.12,69.7,-19.48,93,2026-12-23,Below,live,NASDAQ:IOND
